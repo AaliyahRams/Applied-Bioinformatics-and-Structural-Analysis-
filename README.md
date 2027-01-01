@@ -13,10 +13,10 @@ The project is designed as a hands-on implementation of computational structural
 
 Objectives
 
--Retrieve biological sequences and structures from public databases
--Perform sequence similarity analysis using BLAST
--Conduct multiple sequence alignment (MSA)
--Analyze conserved domains and motifs
--Predict protein secondary and tertiary structures
--Refine and validate predicted protein models
--Interpret structural and functional relationships
+-Retrieve biological sequences and structures from public database.
+-Perform sequence similarity analysis using BLAST.
+-Conduct multiple sequence alignment (MSA).
+-Analyze conserved domains and motifs.
+-Predict protein secondary and tertiary structures.
+-Refine and validate predicted protein models.
+-Interpret structural and functional relationships.
