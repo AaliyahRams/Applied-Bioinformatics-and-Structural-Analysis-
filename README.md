@@ -1,7 +1,7 @@
 # Applied-Bioinformatics-and-Structural-Analysis-
 Practical Structural Bioinformatics Workflow integrating sequence analysis,protein structure prediction,refinement and validation using computational biology tools.
 Applied-Bioinformatics-Structural-Analysis-Internship
-Practical structural bioinformatics workflow integrating sequence retrieval, sequence analysis, protein structure prediction, refinement, and validation using computational biology tools.
+
 
 BioCode Innovators | Structural Bioinformatics Practical Series Internship Program
 
@@ -13,10 +13,10 @@ The project is designed as a hands-on implementation of computational structural
 
 Objectives
 
-Retrieve biological sequences and structures from public databases
-Perform sequence similarity analysis using BLAST
-Conduct multiple sequence alignment (MSA)
-Analyze conserved domains and motifs
-Predict protein secondary and tertiary structures
-Refine and validate predicted protein models
-Interpret structural and functional relationships
+-Retrieve biological sequences and structures from public databases
+-Perform sequence similarity analysis using BLAST
+-Conduct multiple sequence alignment (MSA)
+-Analyze conserved domains and motifs
+-Predict protein secondary and tertiary structures
+-Refine and validate predicted protein models
+-Interpret structural and functional relationships
